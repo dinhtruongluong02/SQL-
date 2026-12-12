@@ -1,20 +1,20 @@
 #   🔨 Case study from 365 Data Science 
 ###  🔨 Case description 
 
-- Overview: 365 Data Science - A study platform - want to extract insightful information from students who enrolled for some certain course tracks. Based on analysis, the company would like to know the extent that student are engaged and motivated in a certain course track from the platform to complete the course they enrolled in. 
+- Overview: 365 Data Science study platform wants to extract insightful information from students who enrolled for some certain course tracks. Based on analysis, the company would like to know the extent that student are engaged and motivated in a certain course track from the platform to complete the course they enrolled in. 
 - Goal: Figuring out the number of students of each course, analyzing the period of time students spending to complete a course on the platform and comparing them to each other to discover which course motivate students the most.
 
 ### Database structure
 `sql_and_tableau` database, consisting of the following tables:
 
 - `career_track_info`
-    - `track_id` – the unique identification of a track, which serves as the primary key to the table
-    - `track_name` – the name of the track
+    - `track_id` : the unique identification of a track, which serves as the primary key to the table
+    - `track_name` : the name of the track
 - `career_track_student_enrollments`
-    - `student_id` – the unique identification of a student
-    - `track_id` – the unique identification of a track.
-    - `date_enrolled` – the date the student enrolled in the track.
-    - `date_completed` – the date the student completed the track.
+    - `student_id` : the unique identification of a student
+    - `track_id` : the unique identification of a track.
+    - `date_enrolled` : the date the student enrolled in the track.
+    - `date_completed` : the date the student completed the track.
  
 ### Detailed approach
 Identify analyzed questions
