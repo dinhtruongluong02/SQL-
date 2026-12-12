@@ -1,4 +1,4 @@
-#   🔨 Case study from 365 Data Science 
+#   🔨 Student Engagement & Track Completion Analysis 
 ###  🔨 Case description 
 
 - Overview: 365 Data Science study platform wants to extract insightful information from students who enrolled for some certain course tracks. Based on analysis, the company would like to know the extent that student are engaged and motivated in a certain course track from the platform to complete the course they enrolled in. 
@@ -6,7 +6,6 @@
 
 ### Database structure
 `sql_and_tableau` database, consisting of the following tables:
-
 - `career_track_info`
     - `track_id` : the unique identification of a track, which serves as the primary key to the table
     - `track_name` : the name of the track
